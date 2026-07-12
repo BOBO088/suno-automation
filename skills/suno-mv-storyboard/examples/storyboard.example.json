@@ -1,0 +1,89 @@
+{
+  "song": "不低头",
+  "aspect": "9:16",
+  "duration_estimate_sec": null,
+  "generated_at": "2026-07-12T21:55:00+08:00",
+  "visual_style": "Cinematic neo-noir: wet city night, sodium amber against deep blue-black, lone figure against urban indifference.",
+  "sections": [
+    {
+      "type": "intro",
+      "lines": [],
+      "mood": "still, expectant",
+      "palette": ["#0a0e1a", "#d97706"],
+      "key_images": ["wet asphalt", "sodium streetlight", "lone silhouette", "delivery scooter"]
+    },
+    {
+      "type": "verse 1",
+      "lines": [
+        "凌晨三点的街头 只有路灯 还在亮着",
+        "送完 最后一单 汗水 早已 浸透了衣裳",
+        "那些 疯狂的闹钟 叫不醒 装睡的 城市",
+        "深夜里 的叹息 瞬间 淹没在 人海的 汪洋"
+      ],
+      "mood": "intimate, weary",
+      "palette": ["#0a0e1a", "#1e293b", "#d97706"],
+      "key_images": ["lone courier", "wet asphalt", "sodium streetlight", "exhausted posture", "empty street"]
+    },
+    {
+      "type": "verse 2",
+      "lines": [
+        "房租 又涨了 梦想 却在一点点 缩水",
+        "地铁 的早高峰 挤碎了 年少时 所有的 骄傲和狂妄",
+        "抬头看 满天的乌云 压得 让人 快要 窒息",
+        "低下头 只有那 影子 与自己 孤单地 相依"
+      ],
+      "mood": "anxious, compressed",
+      "palette": ["#1e293b", "#475569", "#94a3b8"],
+      "key_images": ["cramped subway car", "rent receipt", "storm clouds", "lone shadow"]
+    },
+    {
+      "type": "chorus",
+      "lines": [
+        "那就 遍体鳞伤吧 我也 绝不弯腰 投降 呀",
+        "就算这 逆风的方向 也许 更加 适合 飞翔 吧",
+        "原谅我 这一生 骨子里 倔强 绝不 认命"
+      ],
+      "mood": "defiant, surging",
+      "palette": ["#dc2626", "#f59e0b", "#0a0e1a"],
+      "key_images": ["fist raised", "headwind", "lightning breaking clouds", "figure standing"]
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "line_text": "",
+      "section": "intro",
+      "image_prompt": "Wide establishing shot of empty city street at 3am, single sodium streetlight casting warm amber pool on wet asphalt, light rain, distant glow of closed shops, cinematic 35mm grain, deep blue-black palette with warm amber accents",
+      "camera": "slow push-in",
+      "transition_in": "cut",
+      "emphasis": "low"
+    },
+    {
+      "id": "s002",
+      "line_text": "凌晨三点的街头 只有路灯 还在亮着",
+      "section": "verse 1",
+      "image_prompt": "Medium shot of lone courier walking away from camera down empty 3am street, sodium streetlight overhead casting long shadow, wet asphalt reflecting orange light, faint city haze in distance, melancholic blue-black palette with amber highlights",
+      "camera": "slow push-in",
+      "transition_in": "crossfade",
+      "emphasis": "normal"
+    },
+    {
+      "id": "s003",
+      "line_text": "送完 最后一单 汗水 早已 浸透了衣裳",
+      "section": "verse 1",
+      "image_prompt": "Close-up of courier's sweat-dampened collar and worn delivery bag strap, neon shop signs blurred in background bokeh, warm-cool color contrast, shallow depth of field, documentary realism",
+      "camera": "static",
+      "transition_in": "cut",
+      "emphasis": "normal"
+    },
+    {
+      "id": "s004",
+      "line_text": "那就 遍体鳞伤吧 我也 绝不弯腰 投降 呀",
+      "section": "chorus",
+      "image_prompt": "Low angle shot of figure standing defiant against storm wind, jacket flapping, lightning illuminating dark clouds behind, rain streaking diagonally across frame, saturated red-orange rim light on figure, cinematic 35mm grain, powerful and resolute mood",
+      "camera": "slow push-in",
+      "transition_in": "zoom-punch",
+      "emphasis": "high"
+    }
+  ]
+}

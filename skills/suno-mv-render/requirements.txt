@@ -1,0 +1,6 @@
+# Suno MV Render dependencies
+# Install into .venv-mv (PEP 668 - system Python is externally managed)
+stable-ts>=2.19.0
+Pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.10.0
