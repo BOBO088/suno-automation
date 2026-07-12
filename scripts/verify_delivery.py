@@ -226,9 +226,9 @@ def check_audio(p: Path, results: list, strict: bool):
     if size > REQ["audio"]["max_bytes"]:
         # 番茄页面未规定音频文件大小上限;50MB 是脚本软建议(约 5 分钟 16bit/44.1kHz/立体声 wav 物理大小)
         # 母带 wav 体积偏大可接受,只提示不阻断
-        results.append(("音​频​", "大​小​", f"⚠ {size // 1024 // 1024}MB > 50MB（页面无硬限制,母带 wav 偏大可接受）", False))
+        results.append(("音频", "大小", f"⚠ {size // 1024 // 1024}MB > 50MB（页面无硬限制,母带 wav 偏大可接受）", False))
     else:
-        results.append(("音​频​", "大​小​", f"✓ {size // 1024} KB", False))
+        results.append(("音频", "大小", f"✓ {size // 1024} KB", False))
     try:
         m = get_audio_meta(p)
     except Exception as e:
